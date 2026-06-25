@@ -25,12 +25,13 @@ function App() {
       distance: '60px',
       duration: 2500,
       delay: 400,
-      reset: true
+      reset: true,
+      viewFactor: 0.0
     });
 
     sr.reveal(`.home__data, .about__img, .skills__content, .qualification__tabs`);
     sr.reveal(`.home__img, .about__data, .portfolio__container`, { delay: 600 });
-    sr.reveal(`.qualification__sections, .contact__container`, { interval: 100 });
+    sr.reveal(`.qualification__sections, .contact__container`, { interval: 100, reset: false });
     sr.reveal(`.section__title, .section__subtitle`, { origin: 'left' });
   }, []);
 
@@ -121,8 +122,8 @@ function App() {
               </div>
               <div className="home__data">
                 <h1 className="home__title">Hi, I'am Fauzan Azima</h1>
-                <h3 className="home__subtitle">Web, Mobile Dev &amp; Ui/Ux Design</h3>
-                <p className="home__description">Experience in web development, ui/ux design and mobile development.</p>
+                <h3 className="home__subtitle">Fullstack Developer, Machine Learning Engineer &amp; Ui/Ux Design</h3>
+                <p className="home__description">Experience in Web & Mobile Development, Ui/Ux Design, Machine Learning Engineer, Graphic Design, and Informatics Teacher.</p>
                 <a className="button button--flex home__button" href="#contact">
                   Contact Me<i className="uil uil-message button__icon"></i>
                 </a>
@@ -145,8 +146,7 @@ function App() {
             <img alt="" className="about__img" src="./packages/images/Pass Foto Biru.png" />
             <div className="about__data">
               <p className="about__description">
-                Ui/Ux Design, Web &amp; android Developer, with extensive knowledge and years of experience,
-                Independent Study at Bangkit Academy and Laboratory assistant at informatics engineering UMJ.
+                Seorang lulusan Teknik Informatika Universitas Muhammadiyah Jakarta (IPK 3.74) yang terpilih sebagai lulusan hafizh terbaik. Memiliki keahlian teknis mendalam sebagai Full-stack Developer, Android Developer (Alumni Bangkit Batch 2), dan Machine Learning Engineer (Alumni Coding Camp 2025). Menggabungkan pengalaman praktis dalam pengembangan perangkat lunak dengan keterampilan pedagogis dan komunikasi yang kuat.
               </p>
               <div className="about__info">
                 <div>
@@ -154,7 +154,7 @@ function App() {
                   <span className="about__info-name">Years <br /> experience</span>
                 </div>
                 <div>
-                  <span className="about__info-title">05+</span>
+                  <span className="about__info-title">15+</span>
                   <span className="about__info-name">Completed <br /> certifications</span>
                 </div>
                 <div>
@@ -163,7 +163,7 @@ function App() {
                 </div>
               </div>
               <div className="about__buttons">
-                <a className="button button--flex" download="" href="./packages/pdf/CV Fauzan .pdf">
+                <a className="button button--flex" download="" href="./packages/pdf/CV-Fauzan.pdf">
                   Download CV<i className="uil uil-download-alt button__icon"></i>
                 </a>
               </div>
@@ -176,121 +176,124 @@ function App() {
           <span className="section__subtitle">My technical level</span>
           <div className="skills__container container grid">
             <div>
-
               <div className="skills__content skills__open">
                 <div className="skills__header">
                   <i className="uil uil-analytics skills__icon"></i>
                   <div>
-                    <h1 className="skills__title">General Programming</h1>
-                    <span className="skills__subtitle">More than 2 years</span>
+                    <h1 className="skills__title">Development</h1>
+                    <span className="skills__subtitle">Intermediate Level</span>
                   </div>
                   <i className="uil uil-angle-down skills__arrow"></i>
                 </div>
                 <div className="skills__list grid">
                   <div className="skills__data">
                     <div className="skills__titles">
-                      <h3 className="skills__name">Data Structures &amp; Algorithm</h3>
-                      <span className="skills__number">60%</span>
-                    </div>
-                    <div className="skills__bar">
-                      <span className="skills__percentage skills__python"></span>
-                    </div>
-                  </div>
-                  <div className="skills__data">
-                    <div className="skills__titles">
-                      <h3 className="skills__name">Dynamic Programming</h3>
+                      <h3 className="skills__name">Fullstack Developer</h3>
                       <span className="skills__number">70%</span>
                     </div>
                     <div className="skills__bar">
-                      <span className="skills__percentage skills__tab"></span>
+                      <span className="skills__percentage skills__python" style={{ width: '70%' }}></span>
                     </div>
                   </div>
                   <div className="skills__data">
                     <div className="skills__titles">
-                      <h3 className="skills__name">Code Optimization</h3>
-                      <span className="skills__number">50%</span>
-                    </div>
-                    <div className="skills__bar">
-                      <span className="skills__percentage skills__sql"></span>
-                    </div>
-                  </div>
-                  <div className="skills__data">
-                    <div className="skills__titles">
-                      <h3 className="skills__name">Safe-written Code</h3>
+                      <h3 className="skills__name">Android Developer</h3>
                       <span className="skills__number">70%</span>
                     </div>
                     <div className="skills__bar">
-                      <span className="skills__percentage skills__google"></span>
+                      <span className="skills__percentage skills__tab" style={{ width: '70%' }}></span>
+                    </div>
+                  </div>
+                  <div className="skills__data">
+                    <div className="skills__titles">
+                      <h3 className="skills__name">Machine Learning</h3>
+                      <span className="skills__number">70%</span>
+                    </div>
+                    <div className="skills__bar">
+                      <span className="skills__percentage skills__sql" style={{ width: '70%' }}></span>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
+            
             <div>
-
               <div className="skills__content skills__close">
                 <div className="skills__header">
-                  <i className="uil uil-brackets-curly skills__icon"></i>
+                  <i className="uil uil-users-alt skills__icon"></i>
                   <div>
-                    <h1 className="skills__title">Web &amp; Android Development</h1>
-                    <span className="skills__subtitle">More than 2 years</span>
+                    <h1 className="skills__title">Soft Skills</h1>
+                    <span className="skills__subtitle">Advanced Level</span>
                   </div>
                   <i className="uil uil-angle-down skills__arrow"></i>
                 </div>
                 <div className="skills__list grid">
                   <div className="skills__data">
                     <div className="skills__titles">
-                      <h3 className="skills__name">ReactJS</h3>
-                      <span className="skills__number">60%</span>
+                      <h3 className="skills__name">Leadership</h3>
+                      <span className="skills__number">90%</span>
                     </div>
                     <div className="skills__bar">
-                      <span className="skills__percentage skills__html"></span>
+                      <span className="skills__percentage skills__html" style={{ width: '90%' }}></span>
                     </div>
                   </div>
                   <div className="skills__data">
                     <div className="skills__titles">
-                      <h3 className="skills__name">Java</h3>
-                      <span className="skills__number">80%</span>
+                      <h3 className="skills__name">Public Speaking</h3>
+                      <span className="skills__number">90%</span>
                     </div>
                     <div className="skills__bar">
-                      <span className="skills__percentage skills__css"></span>
-                    </div>
-                  </div>
-                  <div className="skills__data">
-                    <div className="skills__titles">
-                      <h3 className="skills__name">Kotlin</h3>
-                      <span className="skills__number">70%</span>
-                    </div>
-                    <div className="skills__bar">
-                      <span className="skills__percentage skills__js"></span>
-                    </div>
-                  </div>
-                  <div className="skills__data">
-                    <div className="skills__titles">
-                      <h3 className="skills__name">Javascript</h3>
-                      <span className="skills__number">60%</span>
-                    </div>
-                    <div className="skills__bar">
-                      <span className="skills__percentage skills__wordpress"></span>
+                      <span className="skills__percentage skills__css" style={{ width: '90%' }}></span>
                     </div>
                   </div>
                 </div>
               </div>
             </div>
-
-            <div className="skills__content skills__close">
-              <div className="skills__header">
-                <i className="uil uil-money-bill skills__icon"></i>
-                <div>
-                  <h1 className="skills__title">Ui/Ux Design</h1>
-                  <span className="skills__subtitle">More than 2 years</span>
+            
+            <div>
+              <div className="skills__content skills__close">
+                <div className="skills__header">
+                  <i className="uil uil-palette skills__icon"></i>
+                  <div>
+                    <h1 className="skills__title">Design &amp; Microsoft</h1>
+                    <span className="skills__subtitle">Advanced Level</span>
+                  </div>
+                  <i className="uil uil-angle-down skills__arrow"></i>
                 </div>
-
+                <div className="skills__list grid">
+                  <div className="skills__data">
+                    <div className="skills__titles">
+                      <h3 className="skills__name">Graphic Designer</h3>
+                      <span className="skills__number">90%</span>
+                    </div>
+                    <div className="skills__bar">
+                      <span className="skills__percentage skills__js" style={{ width: '90%' }}></span>
+                    </div>
+                  </div>
+                  <div className="skills__data">
+                    <div className="skills__titles">
+                      <h3 className="skills__name">Ui/Ux Design</h3>
+                      <span className="skills__number">90%</span>
+                    </div>
+                    <div className="skills__bar">
+                      <span className="skills__percentage skills__js" style={{ width: '90%' }}></span>
+                    </div>
+                  </div>
+                  <div className="skills__data">
+                    <div className="skills__titles">
+                      <h3 className="skills__name">Microsoft Office</h3>
+                      <span className="skills__number">90%</span>
+                    </div>
+                    <div className="skills__bar">
+                      <span className="skills__percentage skills__js" style={{ width: '90%' }}></span>
+                    </div>
+                  </div>
+                </div>
               </div>
-
             </div>
+            
           </div>
-        </section>
+</section>
 
         <section className="qualification__section" id="qualification">
           <h2 className="section__title">Qualification</h2>
@@ -312,11 +315,12 @@ function App() {
 
                 <div className="qualification__data">
                   <div>
-                    <h3 className="qualification__title">High School Graduate</h3>
-                    <span className="qualification__subtitle">Baitul Qur'an Islamic Boarding School High School</span>
+                    <h3 className="qualification__title">Tahfidz Senior High School</h3>
+                    <span className="qualification__subtitle">Baitul Qur'an Depok</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>Tasmi 20 Juz Bil Ghaib</span>
                     <div className="qualification__calendar">
                       <i className="uil uil-calendar-alt"></i>
-                      2018 - 2021
+                      2018 - 2020
                     </div>
                   </div>
                   <div>
@@ -332,44 +336,27 @@ function App() {
                     <span className="qualification__line"></span>
                   </div>
                   <div>
-                    <h3 className="qualification__title">Independent study of mobile development</h3>
-                    <span className="qualification__subtitle">Bangkit Academy Batch 2</span>
+                    <h3 className="qualification__title">Informatic Engineering - Bachelor's Degree</h3>
+                    <span className="qualification__subtitle">Universitas Muhammadiyah Jakarta</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>IPK 3,74 &amp; Wisudawan Hafiz Terbaik</span>
                     <div className="qualification__calendar">
                       <i className="uil uil-calendar-alt"></i>
-                      September 2024 - Present
+                      2022 - 2026
                     </div>
                   </div>
                 </div>
-
-                <div className="qualification__data">
-                  <div>
-                    <h3 className="qualification__title">Currently studying for a bachelor's degree in informatics engineering</h3>
-                    <span className="qualification__subtitle">Muhammadiyah University of Jakarta</span>
-                    <div className="qualification__calendar">
-                      <i className="uil uil-calendar-alt"></i>
-                      2022 - Present
-                    </div>
-                  </div>
-                  <div>
-                    <span className="qualification__rounder"></span>
-
-                  </div>
-                </div>
-
-
-
 
               </div>
-
-              <div className="qualification__content" data-content="" id="work">
+<div className="qualification__content" data-content="" id="work">
 
                 <div className="qualification__data">
                   <div>
-                    <h3 className="qualification__title"> Tahfidz Teacher of the Qur'an</h3>
-                    <span className="qualification__subtitle"> House Of Qur'an Insan Mulia </span>
+                    <h3 className="qualification__title">Teacher</h3>
+                    <span className="qualification__subtitle">SMK Letris Indonesia 1</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>Teaching Computer and Network Engineering Subjects to 10th and 11th grade students.</span>
                     <div className="qualification__calendar">
                       <i className="uil uil-calendar-alt"></i>
-                      2022 - 2024
+                      09/2024 - 01/2025
                     </div>
                   </div>
                   <div>
@@ -377,7 +364,7 @@ function App() {
                     <span className="qualification__line"></span>
                   </div>
                 </div>
-
+                
                 <div className="qualification__data">
                   <div></div>
                   <div>
@@ -385,24 +372,59 @@ function App() {
                     <span className="qualification__line"></span>
                   </div>
                   <div>
-                    <h3 className="qualification__title"> Futsal Coach </h3>
-                    <span className="qualification__subtitle"> MI Al-Munawwarah</span>
+                    <h3 className="qualification__title">AIK Tahsin TUTOR</h3>
+                    <span className="qualification__subtitle">Universitas Muhammadiyah Jakarta</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>Teaching Tahsin New and old students based on predetermined levels.</span>
+                    <div className="qualification__calendar">
+                      <i className="uil uil-calendar-alt"></i>
+                      02/2024 - Present
+                    </div>
+                  </div>
+                </div>
+
+                <div className="qualification__data">
+                  <div>
+                    <h3 className="qualification__title">Laboratory Research Assistant</h3>
+                    <span className="qualification__subtitle">Universitas Muhammadiyah Jakarta</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>Teaching Student Practicum and Computer Maintenance.</span>
+                    <div className="qualification__calendar">
+                      <i className="uil uil-calendar-alt"></i>
+                      10/2023 - Present
+                    </div>
+                  </div>
+                  <div>
+                    <span className="qualification__rounder"></span>
+                    <span className="qualification__line"></span>
+                  </div>
+                </div>
+                
+                <div className="qualification__data">
+                  <div></div>
+                  <div>
+                    <span className="qualification__rounder"></span>
+                    <span className="qualification__line"></span>
+                  </div>
+                  <div>
+                    <h3 className="qualification__title">Studi Independen (Coding Camp)</h3>
+                    <span className="qualification__subtitle">DBS Foundation</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>Graduate Award Participants in the Machine Learning Department.</span>
+                    <div className="qualification__calendar">
+                      <i className="uil uil-calendar-alt"></i>
+                      10/2023 - Present
+                    </div>
+                  </div>
+                </div>
+
+                <div className="qualification__data">
+                  <div>
+                    <h3 className="qualification__title">Studi Independen (Bangkit Academy)</h3>
+                    <span className="qualification__subtitle">Android Development</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>Graduated from Bangkit Academy batch 2 with a major in Android Development.</span>
                     <div className="qualification__calendar">
                       <i className="uil uil-calendar-alt"></i>
                       2023 - 2024
                     </div>
                   </div>
-                </div>
-
-                <div className="qualification__data">
-                  <div>
-                    <h3 className="qualification__title">Laboratory Assistant</h3>
-                    <span className="qualification__subtitle">Informatics Engineering UMJ</span>
-                    <div className="qualification__calendar">
-                      <i className="uil uil-calendar-alt"></i>
-                      2023 - Present
-                    </div>
-                  </div>
                   <div>
                     <span className="qualification__rounder"></span>
                     <span className="qualification__line"></span>
@@ -416,46 +438,30 @@ function App() {
                     <span className="qualification__line"></span>
                   </div>
                   <div>
-                    <h3 className="qualification__title"> Mentor Tahsin &amp; Tahfidz AIK FT-UMJ </h3>
-                    <span className="qualification__subtitle"> AIK Faculty of Engineering UMJ</span>
+                    <h3 className="qualification__title">Futsal Coach</h3>
+                    <span className="qualification__subtitle">MI Al-Munawwarah</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>3rd place in Larangan neighbourhood.</span>
                     <div className="qualification__calendar">
                       <i className="uil uil-calendar-alt"></i>
-                      2023 - Present
+                      07/2023 - 07/2024
                     </div>
                   </div>
                 </div>
 
                 <div className="qualification__data">
                   <div>
-                    <h3 className="qualification__title">Head of the Science &amp; Technology Department</h3>
-                    <span className="qualification__subtitle">HMIF BEM FT-UMJ</span>
+                    <h3 className="qualification__title">Tahfidz Teacher</h3>
+                    <span className="qualification__subtitle">Rumah Qur'an Insan Mulia Meruya</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>Teaching children aged 8 to 15 years.</span>
                     <div className="qualification__calendar">
                       <i className="uil uil-calendar-alt"></i>
-                      February 2024 - October 2024
+                      09/2022 - 07/2024
                     </div>
                   </div>
                   <div>
                     <span className="qualification__rounder"></span>
-                    <span className="qualification__line"></span>
                   </div>
                 </div>
-
-                <div className="qualification__data">
-                  <div></div>
-                  <div>
-                    <span className="qualification__rounder"></span>
-
-                  </div>
-                  <div>
-                    <h3 className="qualification__title"> Deputy Chairman of the Association </h3>
-                    <span className="qualification__subtitle"> HMIF BEM FT-UMJ</span>
-                    <div className="qualification__calendar">
-                      <i className="uil uil-calendar-alt"></i>
-                      2024 - Present
-                    </div>
-                  </div>
-                </div>
-
 
               </div>
             </div>
@@ -468,12 +474,11 @@ function App() {
             <div className="swiper-wrapper">
 
               <div className="portfolio__content grid swiper-slide">
-                <img alt="" className="portfolio__img" src="./packages/images/ajemTrip.png" />
+                <img alt="" className="portfolio__img" src="./packages/images/Florys.jpg" />
                 <div className="portfolio_">
-                  <h3 className="portfolio__title">Ajem Trip Travel</h3>
-                  <p className="portfolio__description">Ajem Trip travel application that supports users in booking
-                    travel tickets and accommodation with a good responsive display.</p>
-                  <a className="button button--flex button--small portfolio__button" href="#">
+                  <h3 className="portfolio__title">Florys</h3>
+                  <p className="portfolio__description">Aplikasi observasi dan pengenalan penyakit daun tanaman (Flora Leaf Observation &amp; Recognition System).</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://github.com/AzimaF/Florys" target="_blank">
                     Demo
                     <i className="uil uil-arrow-right button__icon"></i>
                   </a>
@@ -481,12 +486,11 @@ function App() {
               </div>
 
               <div className="portfolio__content grid swiper-slide">
-                <img alt="" className="portfolio__img" src="./packages/images/marvelapp.jpg" />
+                <img alt="" className="portfolio__img" src="./packages/images/catcare.jpg" />
                 <div className="portfolio_">
-                  <h3 className="portfolio__title">MarvelApp Android</h3>
-                  <p className="portfolio__description">The MarvelApp application displays 10 types of Marvel
-                    films with a short description of each story and can also share the types of films.</p>
-                  <a className="button button--flex button--small portfolio__button" href="#">
+                  <h3 className="portfolio__title">CatCare</h3>
+                  <p className="portfolio__description">Aplikasi web deteksi kesehatan kucing menggunakan metode Random Forest.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://catcare-nine.vercel.app" target="_blank">
                     Demo
                     <i className="uil uil-arrow-right button__icon"></i>
                   </a>
@@ -494,44 +498,53 @@ function App() {
               </div>
 
               <div className="portfolio__content grid swiper-slide">
-                <img alt="" className="portfolio__img" src="./packages/images/dicodingevent.jpg" />
+                <img alt="" className="portfolio__img" src="./packages/images/BYD.png" />
                 <div className="portfolio_">
-                  <h3 className="portfolio__title">Dicoding Event Android</h3>
-                  <p className="portfolio__description">Dicoding Event application that displays ongoing
-                    and finished events with a description of the event, and can make some of these
-                    events favorites.</p>
-                  <a className="button button--flex button--small portfolio__button" href="#">
+                  <h3 className="portfolio__title">BYD BIPO Serpong</h3>
+                  <p className="portfolio__description">Website company profile interaktif untuk dealer resmi BYD BIPO Serpong.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://byddealerserpong.com" target="_blank">
                     Demo
                     <i className="uil uil-arrow-right button__icon"></i>
                   </a>
                 </div>
               </div>
+
               <div className="portfolio__content grid swiper-slide">
-                <img alt="" className="portfolio__img" src="./packages/images/canalyze.jpg" />
+                <img alt="" className="portfolio__img" src="./packages/images/Wuling.png" />
                 <div className="portfolio_">
-                  <h3 className="portfolio__title">Cancer Analyze Android</h3>
-                  <p className="portfolio__description">The cancer analysis application can take images
-                    from the Android gallery and analyze the image to see whether it contains cancer
-                    or not.</p>
-                  <a className="button button--flex button--small portfolio__button" href="#">
+                  <h3 className="portfolio__title">Wuling MIMOSA BSD</h3>
+                  <p className="portfolio__description">Website company profile interaktif untuk dealer resmi Wuling MIMOSA BSD.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://wulingdealerbsd.com" target="_blank">
                     Demo
                     <i className="uil uil-arrow-right button__icon"></i>
                   </a>
                 </div>
               </div>
+              
               <div className="portfolio__content grid swiper-slide">
-                <img alt="" className="portfolio__img" src="./packages/images/dicodingstory.jpg" />
+                <img alt="" className="portfolio__img" src="./packages/images/Mister-White.png" />
                 <div className="portfolio_">
-                  <h3 className="portfolio__title">Dicoding Story App Android</h3>
-                  <p className="portfolio__description">The Dicoding Story App displays several stories
-                    from other people's dicoding accounts and can create stories with each dicoding
-                    account.</p>
-                  <a className="button button--flex button--small portfolio__button" href="#">
+                  <h3 className="portfolio__title">Mister White Games</h3>
+                  <p className="portfolio__description">Sebuah project pengembangan aplikasi web untuk Mister White Games.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://azimaf.github.io/mister-white/" target="_blank">
                     Demo
                     <i className="uil uil-arrow-right button__icon"></i>
                   </a>
                 </div>
               </div>
+              
+              <div className="portfolio__content grid swiper-slide">
+                <img alt="" className="portfolio__img" src="./packages/images/LMS.png" />
+                <div className="portfolio_">
+                  <h3 className="portfolio__title">Learning Management System</h3>
+                  <p className="portfolio__description">Sistem Manajemen Pembelajaran (LMS) yang dikembangkan untuk SMP Muhammadiyah 36.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://azimaf.github.io/lms-uks/" target="_blank">
+                    Demo
+                    <i className="uil uil-arrow-right button__icon"></i>
+                  </a>
+                </div>
+              </div>
+
             </div>
 
             <div className="swiper-button-next">
@@ -545,7 +558,7 @@ function App() {
           </div>
         </section>
         <div className="prt" style={{ marginTop: "50px" }}>
-          <a className="button button--flex" download="" href="./packages/pdf/CV Fauzan .pdf">
+          <a className="button button--flex" download="" href="./packages/pdf/Portofolio.pdf">
             Download Portfolio<i className="uil uil-download-alt button__icon"></i>
           </a>
         </div>
@@ -581,30 +594,38 @@ function App() {
                 </div>
               </div>
             </div>
-            <form action="" className="contact__form grid">
+            <form className="contact__form grid" onSubmit={(e) => {
+              e.preventDefault();
+              const name = e.target.name.value;
+              const email = e.target.email.value;
+              const subject = e.target.subject.value;
+              const desc = e.target.desc.value;
+              const body = `Name: ${name}%0AEmail: ${email}%0A%0A${desc}`;
+              window.open(`mailto:azzamfauzan21@gmail.com?subject=${encodeURIComponent(subject)}&body=${body}`, '_self');
+            }}>
               <div className="contact__inputs grid">
                 <div className="contact__content">
-                  <label className="contact__label" htmlFor="">Name</label>
-                  <input className="contact__input" type="text" />
+                  <label className="contact__label">Name</label>
+                  <input className="contact__input" type="text" name="name" required />
                 </div>
                 <div className="contact__content">
-                  <label className="contact__label" htmlFor="">E-mail</label>
-                  <input className="contact__input" type="email" />
+                  <label className="contact__label">E-mail</label>
+                  <input className="contact__input" type="email" name="email" required />
                 </div>
               </div>
               <div className="contact__content">
-                <label className="contact__label" htmlFor="">Subject</label>
-                <input className="contact__input" type="text" />
+                <label className="contact__label">Subject</label>
+                <input className="contact__input" type="text" name="subject" required />
               </div>
               <div className="contact__content">
-                <label className="contact__label" htmlFor="">Description</label>
-                <textarea className="contact__input" cols="0" id="" name="" rows="7"></textarea>
+                <label className="contact__label">Description</label>
+                <textarea className="contact__input" name="desc" cols="0" rows="7" required></textarea>
               </div>
               <div>
-                <a className="button button--flex" href="#">
+                <button type="submit" className="button button--flex" style={{border: 'none', outline: 'none', cursor: 'pointer', fontFamily: 'inherit'}}>
                   Send message
                   <i className="uil uil-message button__icon"></i>
-                </a>
+                </button>
               </div>
             </form>
           </div>
