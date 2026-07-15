@@ -545,6 +545,42 @@ function App() {
                 </div>
               </div>
 
+              <div className="portfolio__content grid swiper-slide">
+                <img alt="" className="portfolio__img" src="./packages/images/Sistem-Rekomendasi-Film.png" />
+                <div className="portfolio_">
+                  <h3 className="portfolio__title">Sistem Rekomendasi Film</h3>
+                  <p className="portfolio__description">Project sistem rekomendasi film yang telah dibuat ke dalam web.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://github.com/AzimaF/sistem-rekomendasi-film/tree/main" target="_blank">
+                    Demo
+                    <i className="uil uil-arrow-right button__icon"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div className="portfolio__content grid swiper-slide">
+                <img alt="" className="portfolio__img" src="./packages/images/Web-Photoboth.png" />
+                <div className="portfolio_">
+                  <h3 className="portfolio__title">Web Photobooth</h3>
+                  <p className="portfolio__description">Project aplikasi photobooth berbasis web yang interaktif.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://azimaf.github.io/web-photoboth/" target="_blank">
+                    Demo
+                    <i className="uil uil-arrow-right button__icon"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div className="portfolio__content grid swiper-slide">
+                <img alt="" className="portfolio__img" src="./packages/images/generative-ai.png" />
+                <div className="portfolio_">
+                  <h3 className="portfolio__title">Generative AI</h3>
+                  <p className="portfolio__description">Project belajar fundamental Generative AI.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://github.com/AzimaF/belajar-fundamental-generative-ai" target="_blank">
+                    Demo
+                    <i className="uil uil-arrow-right button__icon"></i>
+                  </a>
+                </div>
+              </div>
+
             </div>
 
             <div className="swiper-button-next">
