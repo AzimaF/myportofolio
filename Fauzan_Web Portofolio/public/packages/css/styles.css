@@ -604,6 +604,14 @@ img {
   display: grid;
   grid-template-columns: 1fr max-content 1fr;
   column-gap: 1.5rem;
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.qualification__data.qualification__visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .qualification__title {
@@ -753,6 +761,14 @@ img {
 /*==================== PORTFOLIO ====================*/
 .portfolio__container {
   overflow: initial;
+  opacity: 0;
+  transform: translateY(-40px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.portfolio__container.portfolio__visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .portfolio__content {

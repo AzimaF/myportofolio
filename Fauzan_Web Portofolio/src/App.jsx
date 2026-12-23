@@ -30,9 +30,30 @@ function App() {
     });
 
     sr.reveal(`.home__data, .about__img, .skills__content, .qualification__tabs`);
-    sr.reveal(`.home__img, .about__data, .portfolio__container`, { delay: 600 });
-    sr.reveal(`.qualification__sections, .contact__container`, { interval: 100, reset: false });
+    sr.reveal(`.home__img, .about__data`, { delay: 600 });
+    sr.reveal(`.contact__container`, { interval: 100, reset: false });
     sr.reveal(`.section__title, .section__subtitle`, { origin: 'left' });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.target.classList.contains('portfolio__container')) {
+            entry.target.classList.toggle('portfolio__visible', entry.isIntersecting);
+          } else if (entry.target.classList.contains('qualification__data')) {
+            entry.target.classList.toggle('qualification__visible', entry.isIntersecting);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+
+    const portfolioEl = document.querySelector('.portfolio__container');
+    if (portfolioEl) observer.observe(portfolioEl);
+
+    const qualItems = document.querySelectorAll('.qualification__data');
+    qualItems.forEach((item) => observer.observe(item));
+
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -163,7 +184,7 @@ function App() {
                 </div>
               </div>
               <div className="about__buttons">
-                <a className="button button--flex" download="" href="./packages/pdf/CV-Fauzan.pdf">
+                <a className="button button--flex" download="CV Fauzan Azima.pdf" href="./packages/pdf/CV Fauzan Azima.pdf">
                   Download CV<i className="uil uil-download-alt button__icon"></i>
                 </a>
               </div>
@@ -350,6 +371,23 @@ function App() {
 <div className="qualification__content" data-content="" id="work">
 
                 <div className="qualification__data">
+                  <div></div>
+                  <div>
+                    <span className="qualification__rounder"></span>
+                    <span className="qualification__line"></span>
+                  </div>
+                  <div>
+                    <h3 className="qualification__title">Web &amp; App Developer</h3>
+                    <span className="qualification__subtitle">PT. Radio Elshinta</span>
+                    <span className="qualification__subtitle" style={{display: 'block', marginTop: '0.25rem', fontSize: '0.813rem'}}>Developed web and mobile applications, including an employee attendance system for HR and a digital asset tracking system for General Affairs.</span>
+                    <div className="qualification__calendar">
+                      <i className="uil uil-calendar-alt"></i>
+                      09/2026 - Present
+                    </div>
+                  </div>
+                </div>
+
+                <div className="qualification__data">
                   <div>
                     <h3 className="qualification__title">Teacher</h3>
                     <span className="qualification__subtitle">SMK Letris Indonesia 1</span>
@@ -472,6 +510,30 @@ function App() {
           <span className="section__subtitle">Most recent works</span>
           <div className="portfolio__container container swiper-container">
             <div className="swiper-wrapper">
+
+              <div className="portfolio__content grid swiper-slide">
+                <img alt="" className="portfolio__img" src="./packages/images/ehrms.png" />
+                <div className="portfolio_">
+                  <h3 className="portfolio__title">EHRMS (Elshinta HRMS)</h3>
+                  <p className="portfolio__description">Sistem Manajemen SDM untuk PT. Radio Elshinta dengan fitur absensi berbasis geofencing, notifikasi real-time FCM, RESTful API, dan pencegahan fake GPS.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://absen.elshinta.co.id/ehrms/login" target="_blank">
+                    Demo
+                    <i className="uil uil-arrow-right button__icon"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div className="portfolio__content grid swiper-slide">
+                <img alt="" className="portfolio__img" src="./packages/images/porto-game.jpeg" />
+                <div className="portfolio_">
+                  <h3 className="portfolio__title">Porto Game</h3>
+                  <p className="portfolio__description">Website portofolio interaktif bergaya game yang menampilkan profil, pengalaman, dan karya secara kreatif.</p>
+                  <a className="button button--flex button--small portfolio__button" href="https://azimaf.github.io/web-porto-game/" target="_blank">
+                    Demo
+                    <i className="uil uil-arrow-right button__icon"></i>
+                  </a>
+                </div>
+              </div>
 
               <div className="portfolio__content grid swiper-slide">
                 <img alt="" className="portfolio__img" src="./packages/images/Florys.jpg" />

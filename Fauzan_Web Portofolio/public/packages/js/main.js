@@ -65,6 +65,9 @@ tabs.forEach((tab) => {
       tab.classList.remove("qualification__active");
     });
     tab.classList.add("qualification__active");
+
+    // Recalculate layout for ScrollReveal and Swiper after tab height changes
+    window.dispatchEvent(new Event("resize"));
   });
 });
 
